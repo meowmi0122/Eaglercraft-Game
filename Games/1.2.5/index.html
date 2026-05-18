@@ -359,7 +359,7 @@ const renderer = new marked.Renderer();
 renderer.code = (arg1, language) => {
 const codeText = typeof arg1 === 'object' ? arg1.text : arg1;
 const lang = language || "TEXT";
-return `<div class="code-container"><div class="code-header"><span>${lang.toUpperCase()}</span><button class="copy-btn" onclick="copyCode(this)">${copyIcon} 複製</button></div><pre><code>${codeText}</code></pre></div>`;
+return `<div class="code-container"><div class="code-header"><span>${lang.toUpperCase()}</span><button class="copy-btn" onclick="copyCode(this)">${copyIcon} Copy</button></div><pre><code>${codeText}</code></pre></div>`;
 };
 marked.setOptions({ renderer: renderer, gfm: true, breaks: true });
 
@@ -367,7 +367,7 @@ function copyCode(btn) {
 const code = btn.closest('.code-container').querySelector('code').innerText;
 navigator.clipboard.writeText(code).then(() => {
 const oldHTML = btn.innerHTML;
-btn.innerHTML = `${checkIcon} 已複製`;
+btn.innerHTML = `${checkIcon} Copied!`;
 btn.classList.add('success');
 setTimeout(() => {
 btn.innerHTML = oldHTML;
