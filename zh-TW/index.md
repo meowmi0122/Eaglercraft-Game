@@ -6,20 +6,20 @@
 
 ## 電腦
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5/zh-TW">
   <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5" style="color: inherit; text-decoration: none;">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5/zh-TW" style="color: inherit; text-decoration: none;">
   1.2.5
 </a>
 
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2/zh-TW">
   <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2" style="color: inherit; text-decoration: none;">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2/zh-TW" style="color: inherit; text-decoration: none;">
   1.5.2
 </a>
 
@@ -35,19 +35,19 @@
 
 ## 全部
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5/zh-TW">
   <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5" style="color: inherit; text-decoration: none;">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5/zh-TW" style="color: inherit; text-decoration: none;">
   1.2.5
 </a>
 
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2/zh-TW">
   <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
-### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2" style="color: inherit; text-decoration: none;">
+### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2/zh-TW" style="color: inherit; text-decoration: none;">
   1.5.2
 </a>
