@@ -1,7 +1,13 @@
+#### 語言
+<img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/language.svg" width="45">
+
+[English](https://eaglercraft-game-offline.vercel.app)．中文繁體
+
+
 ## 電腦
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5">
-  <img src="SVG/folder.svg" width="100">
+  <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5" style="color: inherit; text-decoration: none;">
@@ -10,7 +16,7 @@
 
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2">
-  <img src="SVG/folder.svg" width="100">
+  <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2" style="color: inherit; text-decoration: none;">
@@ -23,14 +29,14 @@
 
 **沒有檔案**  
 
-<img src="SVG/folder.svg" width="100">
+<img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 
 ---
 
 ## 全部
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5">
-  <img src="SVG/folder.svg" width="100">
+  <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.2.5" style="color: inherit; text-decoration: none;">
@@ -39,7 +45,7 @@
 
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2">
-  <img src="SVG/folder.svg" width="100">
+  <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/folder.svg" width="100">
 </a>
 
 ### <a href="https://eaglercraft-game-offline.vercel.app/Games/1.5.2" style="color: inherit; text-decoration: none;">
