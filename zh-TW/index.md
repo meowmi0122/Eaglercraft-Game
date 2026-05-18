@@ -1,7 +1,7 @@
 #### 語言
 <img src="https://raw.githubusercontent.com/meowmi0122/Eaglercraft-Offline-Game/refs/heads/main/SVG/language.svg" width="45">
 
-[English](https://eaglercraft-game-offline.vercel.app)．中文繁體
+English．[中文繁體](https://eaglercraft-game-offline.vercel.app/zh-TW)   |   [Google Translate](https://eaglercraft--game--offline-vercel-app.translate.goog)
 
 
 ## 電腦
